@@ -17,6 +17,13 @@ class TriageRequest(BaseModel):
     text: str
     top_k: int = 3
 
+@app.get("/")
+def root():
+    return {
+        "service": "Bit24CyberAgent Triage API",
+        "endpoints": ["/health", "/triage", "/docs"],
+    }
+
 @app.get("/health")
 def health():
     return {"status": "ok", "model": "cyber_agent_mobile.pt"}
