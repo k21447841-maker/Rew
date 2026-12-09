@@ -1,0 +1,1 @@
+GET /api/user?id=105 returned 200 with another user's email and role
